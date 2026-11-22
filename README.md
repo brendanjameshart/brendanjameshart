@@ -1,20 +1,20 @@
-# Brendan Hart | Economist and Founder, The Power Curve
+# Brendan Hart | Economist | Founder and Publisher, The Power Curve
 
-## About
+I'm an economist and entrepreneur who studies how economic power is created, compounded, and constrained. I have spent two decades building teams and organizations across industry and government.
 
-I am an economist, entrepreneur, and executive advisor with two decades of experience building organizations and leading transformation across technology, defense, human capital, and government. My work connects economic analysis with the decisions leaders face when allocating capital, building institutional capacity, and setting strategy under uncertainty.
+As publisher of The Power Curve, I analyze strategic competition, economic infrastructure, and institutional resilience for leaders who run organizations, develop policy, and allocate capital. My work combines an economist’s discipline about incentives and constraints with an operator’s experience founding ventures in defense, technology, and workforce development.
 
-Through my writing, teaching, and advisory work, I examine how markets, institutions, technology, and capital shape economic power. My work translates structural change into economic intelligence: where power is accumulating, what drives its concentration, and how it affects investment, policy, and competition. My perspective combines an economist’s focus on incentives, constraints, and institutions with an entrepreneur’s understanding of what it takes to build and execute.
+I served as a team leader in the U.S. Marine Corps Fleet Anti-Terrorism Security Team before co-founding BMNT, a defense innovation accelerator that created a commercial bridge between Silicon Valley and Washington. BMNT helped emerging technology companies win government funding, including companies later acquired by Google, Amazon, and Microsoft. I also co-founded SVA, which has served more than 750,000 members across 1,500 chapters since founding and helped secure the passage and implementation of the Post-9/11 GI Bill.
 
-I began my career as a team leader in the United States Marine Corps premier antiterrorism unit before co-founding BMNT and SVA. My experience across government and business informs my approach to turning strategic ambition into organizational capability.
+I speak at global forums such as the Milken Institute Global Conference and the Aspen Security Forum. I was a Senior Fellow at the Center for the Study of the Presidency and Congress and a member of the Aspen Institute’s Society of Fellows. My work has been featured by ABC News, USA Today, The Boston Globe, and U.S. News & World Report.
 
-I hold degrees from Dartmouth College and the University of Virginia Darden School of Business.
+I earned degrees from Dartmouth College and the University of Virginia Darden School of Business.
 
-## The Power Curve
+## Where I focus
 
 The Power Curve explores how, why, and where economic power compounds. We focus on the forces reshaping the allocation of capital, the terms of competition, and the choices available to governments and businesses.
 
-**[Explore the full research library →](https://brendanhart.com/library)**
+**[Explore our intelligence library →](https://brendanhart.com/library)**
 
 **[Work with us →](https://brendanhart.com/work-with-us)**
 
@@ -33,9 +33,8 @@ The July breach separated corporate control of a model from operational control 
 *Essay · Strategic Competition · July 2026*  
 Prime contractors are acquiring options on the future industrial base with a rounding error of capital, and the sequence rather than the sum is what should concern policymakers.
 
+## How to learn more
+
+[Website](https://brendanhart.com) · [Intelligence library](https://brendanhart.com/library) · [LinkedIn](https://www.linkedin.com/in/brendanjameshart/) · [Email](mailto:bh@brendanhart.com)
+
 #### **[Subscribe to The Power Curve →](https://brendanhart.com/subscribe)**
-
-## Elsewhere
-
-[Website](https://brendanhart.com) · [Research library](https://brendanhart.com/library) · [LinkedIn](https://www.linkedin.com/in/brendanjameshart/) · [Email](mailto:bh@brendanhart.com)
-
