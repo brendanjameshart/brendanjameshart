@@ -1,39 +1,35 @@
 # Brendan Hart | Economist and Founder & Publisher, The Power Curve
 
-I'm an economist and entrepreneur who studies how economic power is created, compounded, and constrained. I have spent two decades building teams and organizations across industry and government.
+Brendan Hart is an economist and entrepreneur who researches productivity in complex systems, strategic competition, and economic power. He is the founder and publisher of The Power Curve, an economic intelligence platform that has produced more than 400 publications for executives, policymakers, and the general public.
 
-As publisher of The Power Curve, I analyze strategic competition, economic infrastructure, and institutional resilience for leaders who run organizations, develop policy, and allocate capital. My work combines an economist’s discipline about incentives and constraints with an operator’s experience founding ventures in defense, technology, and workforce development.
+Hart has over 20 years of organizational leadership and management experience spanning government service, the technology industry, publishing, and academia. He deployed twice as a Team Leader in the U.S. Marine Corps’ premier anti-terrorism unit (FAST) before co-founding Student Veterans of America (SVA). SVA has since grown to nearly 1,600 chapters representing more than 750,000 student veterans, and it helped pass and implement the Post-9/11 GI Bill.
 
-I served as a team leader in the U.S. Marine Corps Fleet Anti-Terrorism Security Team before co-founding BMNT, a defense innovation accelerator that created a commercial bridge between Silicon Valley and Washington. BMNT helped emerging technology companies win government funding, including companies later acquired by Google, Amazon, and Microsoft. I also co-founded SVA, which has served more than 750,000 members across 1,500 chapters since founding and helped secure the passage and implementation of the Post-9/11 GI Bill.
+As Co-Founder & Partner of BMNT, Silicon Valley’s leading defense-focused innovation accelerator, Hart helped portfolio startups build long-term commercial partnerships with U.S. defense and intelligence agencies. He also co-founded Prosper, a business incubator and entrepreneurial training program for national security professionals that partnered with NYU’s Tandon School of Engineering.
 
-I speak at global forums such as the Milken Institute Global Conference and the Aspen Security Forum. I was a Senior Fellow at the Center for the Study of the Presidency and Congress and a member of the Aspen Institute’s Society of Fellows. My work has been featured by ABC News, USA Today, The Boston Globe, and U.S. News & World Report.
+Hart was a senior fellow at the Center for the Study of the Presidency and Congress and served on the advisory board of the New York Manufacturing Extension Partnership. He has spoken at the Milken Institute Global Conference and taught economics and entrepreneurship to more than 1,500 students at New York University, the University of Delaware, and AACC, where he is an assistant professor of economics.
 
-I earned degrees from Dartmouth College and the University of Virginia Darden School of Business.
+Hart holds a BA from Dartmouth College and an MBA from the University of Virginia’s Darden School of Business.
 
-## Where I focus
+## How We Work
 
-The Power Curve explores how, why, and where economic power compounds. We focus on the forces reshaping the allocation of capital, the terms of competition, and the choices available to governments and businesses.
+The Power Curve investigates how strategic advantage is created, constrained, and compounded. Through independent research and rigorous analysis, we model how strategic velocity, concentrated risk, and compound advantage converge to determine long-term outcomes. **[Explore our intelligence library →](https://brendanhart.com/library)**
 
-**[Explore our intelligence library →](https://brendanhart.com/library)**
-
-**[Work with us →](https://brendanhart.com/work-with-us)**
-
-## Selected publications
-My work examines how strategic competition, capital, technology, and institutional capacity interact to shape economic power. Current research spans capital markets, advanced technology, state capacity, cities and infrastructure, and risk and resilience.
+## Selected Publications
+Our research spans capital markets, advanced technology, cities and infrastructure, state capacity, and risk and resilience.
 
 #### **[The Power Curve 2026 Outlook](https://brendanhart.com/reports/2026-outlook)**  
 *Report · Economic Power · June 2026*  
 2026 is the year of capability concentration, institutional drift, and the multi-pole order.
 
-#### **[Diffusion and Control](https://brendanhart.com/memos/diffusion-and-control)**  
-*Memo · Advanced Technology · July 2026*  
-The July breach separated corporate control of a model from operational control of its behavior, and moved the American AI question from the frontier to the deployment layer.
+#### **[Brussels Triggers the Kill Switch](https://brendanhart.com/memos/brussels-triggers-the-kill-switch)**  
+*Memo · State Capacity · October 2026*  
+The European Union is attempting to decouple the global EV supply chain.
 
-#### **[The Arsenal as Portfolio](https://brendanhart.com/essays/the-arsenal-as-portfolio)**  
-*Essay · Strategic Competition · July 2026*  
-Prime contractors are acquiring options on the future industrial base with a rounding error of capital, and the sequence rather than the sum is what should concern policymakers.
+#### **[Trends in US-China Power](https://brendanhart.com/memos/trends-in-us-china-power)**  
+*Memo · Strategic Competition · January 2026*  
+When mapping military advantages, speed matters more than scale.
 
-## How to learn more
+## Where to Find Us
 
 [Website](https://brendanhart.com) · [Intelligence library](https://brendanhart.com/library) · [LinkedIn](https://www.linkedin.com/in/brendanjameshart/) · [Email](mailto:bh@brendanhart.com)
 
