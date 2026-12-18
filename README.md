@@ -1,4 +1,5 @@
-# Brendan Hart | Economist and Founder & Publisher, The Power Curve
+# Brendan Hart
+## Economist | Marine | Founder & Publisher, The Power Curve
 
 Brendan Hart is an economist and entrepreneur who researches productivity in complex systems, strategic competition, and economic power. He is the founder and publisher of The Power Curve, an economic intelligence platform that has produced more than 400 publications for executives, policymakers, and the general public.
 
