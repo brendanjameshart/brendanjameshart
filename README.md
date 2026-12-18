@@ -31,6 +31,4 @@ When mapping military advantages, speed matters more than scale.
 
 ## Where to Find Us
 
-[Website](https://brendanhart.com) · [Intelligence library](https://brendanhart.com/library) · [LinkedIn](https://www.linkedin.com/in/brendanjameshart/) · [Email](mailto:bh@brendanhart.com)
-
-#### **[Subscribe to The Power Curve →](https://brendanhart.com/subscribe)**
+[Website](https://brendanhart.com) · [Intelligence library](https://brendanhart.com/library) · [LinkedIn](https://www.linkedin.com/in/brendanjameshart/) · [Email](mailto:bh@brendanhart.com) · [Subscribe to The Power Curve →](https://brendanhart.com/subscribe)
